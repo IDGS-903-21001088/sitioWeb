@@ -1,0 +1,39 @@
+body {
+    font-family: "Arial";
+    background: linear-gradient(135deg, #413114 0%, #70592b 100%);
+    min-height: 100vh;
+}
+
+.main-title {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin: 2rem 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.carousel {
+    max-width: 1000px;
+    margin: 0 auto 3rem auto;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cards-container {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0 2rem;
+}
+
+.custom-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-10px);
+}
